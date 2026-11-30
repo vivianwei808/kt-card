@@ -250,5 +250,73 @@ window.KB_TOPICS = [
     "count": 6
    }
   ]
+ },
+ {
+  "slug": "sdd-harness-fullstack",
+  "title": "SDD 规范驱动 + Harness 驾驭工程",
+  "subtitle": "18 章课程的一张知识地图：从 Vibe Coding 到上线交付的完整工程闭环",
+  "description": "基于《SDD 规范驱动 + Harness 驾驭工程 AI 全栈开发》18 章课件与 WanderChina 配套代码整理。从认知地基、工具选型、Prompt、OpenSpec 工作流、Harness 护栏，到全栈实战、Agent Teams、MCP 与 CLI、AI Native、知识保鲜、稳定期加固与面试表达。",
+  "tags": [
+   "SDD",
+   "Harness",
+   "Agent",
+   "OpenSpec",
+   "全栈"
+  ],
+  "updated": "2026-11-30",
+  "accent": "#0f766e",
+  "cards": 112,
+  "layers": [
+   {
+    "name": "认知地基",
+    "color": "#b45309",
+    "count": 10
+   },
+   {
+    "name": "工具与选型",
+    "color": "#0f766e",
+    "count": 8
+   },
+   {
+    "name": "Prompt 工程",
+    "color": "#0369a1",
+    "count": 8
+   },
+   {
+    "name": "OpenSpec 工作流",
+    "color": "#1d4ed8",
+    "count": 11
+   },
+   {
+    "name": "Harness 护栏",
+    "color": "#b91c1c",
+    "count": 9
+   },
+   {
+    "name": "全栈实战",
+    "color": "#be185d",
+    "count": 15
+   },
+   {
+    "name": "Agent Teams",
+    "color": "#7c3aed",
+    "count": 14
+   },
+   {
+    "name": "能力扩展",
+    "color": "#0891b2",
+    "count": 11
+   },
+   {
+    "name": "AI Native",
+    "color": "#a16207",
+    "count": 12
+   },
+   {
+    "name": "进化与交付",
+    "color": "#5b6472",
+    "count": 14
+   }
+  ]
  }
 ];

@@ -22,10 +22,14 @@
 │   │   ├── data.js         K8s 企业级深度研修的分层与卡片
 │   │   ├── README.md       专题索引
 │   │   └── cards/          70 个 Markdown 卡片
-│   └── enterprise-multi-agent/
-│       ├── data.js         企业级多智能体设计实战的分层与卡片
+│   ├── enterprise-multi-agent/
+│   │   ├── data.js         企业级多智能体设计实战的分层与卡片
+│   │   ├── README.md       专题索引
+│   │   └── cards/          90 个 Markdown 卡片
+│   └── sdd-harness-fullstack/
+│       ├── data.js         SDD + Harness 全栈工程的分层与卡片
 │       ├── README.md       专题索引
-│       └── cards/          90 个 Markdown 卡片
+│       └── cards/          112 个 Markdown 卡片
 ├── _build/                生成脚本（可选，重跑会重写 data.js 与 cards）
 └── README.md
 ```
@@ -40,6 +44,7 @@
 - 18 期专题：`index.html#/ai-llm-expert-18`
 - K8s 专题：`index.html#/k8s-enterprise`
 - 多智能体专题：`index.html#/enterprise-multi-agent`
+- SDD 专题：`index.html#/sdd-harness-fullstack`
 
 ## 阅读器
 
@@ -63,3 +68,4 @@
 - `ai-llm-expert-18`：AI 大模型应用专家 18 期，151 张卡片，10 个分层，覆盖 41 章课件。
 - `k8s-enterprise`：K8s 企业级深度研修，70 张卡片，9 个分层，覆盖 40 章课件。
 - `enterprise-multi-agent`：企业级多智能体设计实战，90 张卡片，9 个分层，覆盖 40 讲视频与 CrewAI 配套代码。
+- `sdd-harness-fullstack`：SDD 规范驱动 + Harness 驾驭工程，112 张卡片，10 个分层，覆盖第 2 至 18 章课件与 WanderChina 配套代码。
