@@ -318,5 +318,20 @@ window.KB_TOPICS = [
     "count": 14
    }
   ]
+ },
+ {
+  "slug": "ai-quant-trading",
+  "title": "AI 量化交易训练营",
+  "subtitle": "从行情、财报和事件信息，到研究报告与风险控制",
+  "description": "按课程配套 Agent Skills 与课堂笔记整理，收录五步法、催化剂分析、财报检索、舆情事件、行情数据和风险管理等知识卡。",
+  "tags": ["量化交易", "投研", "RAG", "Agent", "风险管理"],
+  "updated": "2026-12-28",
+  "accent": "#0f766e",
+  "cards": 9,
+  "layers": [
+   {"name": "研究框架", "color": "#1d4ed8", "count": 3},
+   {"name": "数据与工具", "color": "#0f766e", "count": 3},
+   {"name": "工作流与风控", "color": "#b91c1c", "count": 3}
+  ]
  }
 ];
