@@ -323,15 +323,53 @@ window.KB_TOPICS = [
   "slug": "ai-quant-trading",
   "title": "AI 量化交易训练营",
   "subtitle": "从行情、财报和事件信息，到研究报告与风险控制",
-  "description": "按课程配套 Agent Skills 与课堂笔记整理，收录五步法、催化剂分析、财报检索、舆情事件、行情数据和风险管理等知识卡。",
-  "tags": ["量化交易", "投研", "RAG", "Agent", "风险管理"],
+  "description": "按 12 周课程视频、课程代码与 25 份配套资料整理。覆盖投研流程、数据与 Agent、因子研究、回测、交易执行、风控和资产配置。报告回测数字只适用于原报告样本和口径。",
+  "tags": [
+   "量化交易",
+   "投研",
+   "RAG",
+   "Agent",
+   "风险管理"
+  ],
   "updated": "2026-12-28",
   "accent": "#0f766e",
-  "cards": 9,
+  "cards": 120,
   "layers": [
-   {"name": "研究框架", "color": "#1d4ed8", "count": 3},
-   {"name": "数据与工具", "color": "#0f766e", "count": 3},
-   {"name": "工作流与风控", "color": "#b91c1c", "count": 3}
+   {
+    "name": "研究框架",
+    "color": "#1d4ed8",
+    "count": 8
+   },
+   {
+    "name": "数据与工具",
+    "color": "#0f766e",
+    "count": 15
+   },
+   {
+    "name": "工作流与风控",
+    "color": "#b91c1c",
+    "count": 22
+   },
+   {
+    "name": "因子研究与基本面",
+    "color": "#0369a1",
+    "count": 35
+   },
+   {
+    "name": "择时与资产配置",
+    "color": "#7c3aed",
+    "count": 10
+   },
+   {
+    "name": "机器学习与智能研究",
+    "color": "#be185d",
+    "count": 23
+   },
+   {
+    "name": "执行与交易系统",
+    "color": "#047857",
+    "count": 7
+   }
   ]
  }
 ];

@@ -74,4 +74,4 @@
 - `k8s-enterprise`：K8s 企业级深度研修，70 张卡片，9 个分层，覆盖 40 章课件。
 - `enterprise-multi-agent`：企业级多智能体设计实战，90 张卡片，9 个分层，覆盖 40 讲视频与 CrewAI 配套代码。
 - `sdd-harness-fullstack`：SDD 规范驱动 + Harness 驾驭工程，112 张卡片，10 个分层，覆盖第 2 至 18 章课件与 WanderChina 配套代码。
-- `ai-quant-trading`：AI 量化交易训练营，9 张卡片，3 个分层，来自课程配套 Agent Skills 和第八周课堂笔记。
+- `ai-quant-trading`：AI 量化交易训练营，120 张卡片，覆盖课程资料、课堂笔记和 81 个课程视频。
